@@ -1,0 +1,15 @@
+# Build artifacts
+c-scan
+*.o
+test/test_scan
+
+# Reports (scan outputs)
+reports/
+
+# Editor / OS files
+.vscode/
+*.swp
+.DS_Store
+
+# Temporary files
+/tmp/
